@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #1a3c5e;
+  --saffron: #e8701a;
+  --cream: #f8f7f4;
+}
+
+body {
+  @apply bg-cream text-navy antialiased;
+}
+
+::selection {
+  background: #fbe8d8;
+}
